@@ -1,0 +1,61 @@
+<div class="container py-5 mt-5">
+  <div class="row justify-content-center pt-5">
+    <div class="col-md-6 col-lg-5">
+      <div class="clean-card p-4 shadow-sm border-0 bg-light-custom bg-opacity-25 rounded-4">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold fs-4">Create Account</h2>
+          <p class="text-muted small">Join our community today</p>
+        </div>
+
+        @if (errorMessage()) {
+          <div class="alert alert-danger py-2 small border-0 bg-danger bg-opacity-10 text-danger rounded-3">
+            {{ errorMessage() }}
+          </div>
+        }
+
+        @if (successMessage()) {
+          <div class="alert alert-success py-2 small border-0 bg-success bg-opacity-10 text-success rounded-3">
+            {{ successMessage() }}
+          </div>
+        }
+
+        <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Full Name</label>
+            <input type="text" formControlName="Name" class="form-control rounded-3 border-0 py-2 shadow-sm" placeholder="">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Email Address</label>
+            <input type="email" formControlName="Email" class="form-control rounded-3 border-0 py-2 shadow-sm" placeholder="">
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" formControlName="Password" class="form-control rounded-3 border-0 py-2 shadow-sm" placeholder="">
+            <div class="form-text x-small text-muted mt-2">
+              At least 6 chars, 1 uppercase, 1 number
+            </div>
+          </div>
+
+          <button type="submit" [disabled]="registerForm.invalid || isLoading()" 
+                  class="btn btn-clean w-100 py-3 rounded-3 mt-2">
+            @if (isLoading()) {
+              <span class="spinner-border spinner-border-sm me-2"></span>
+              Creating...
+            } @else {
+              Register
+            }
+          </button>
+        </form>
+
+        <div class="text-center mt-4">
+          <p class="text-muted small mb-0">
+            Already have an account? 
+            <a routerLink="/login" class="text-primary-custom fw-bold text-decoration-none">Sign In</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

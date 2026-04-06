@@ -1,0 +1,47 @@
+<div class="container py-5 mt-5">
+  <div class="row justify-content-center pt-5">
+    <div class="col-md-5 col-lg-4">
+      <div class="clean-card p-4 shadow-sm border-0 bg-light-custom bg-opacity-25">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold fs-4">Sign In</h2>
+          <p class="text-muted small">Access your account dashboard</p>
+        </div>
+
+        @if (errorMessage()) {
+          <div class="alert alert-danger py-2 small border-0 bg-danger bg-opacity-10 text-danger rounded-3">
+            {{ errorMessage() }}
+          </div>
+        }
+
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Email Address</label>
+            <input type="email" formControlName="Email" class="form-control rounded-3 border-0 py-2 shadow-sm" placeholder="">
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" formControlName="Password" class="form-control rounded-3 border-0 py-2 shadow-sm" placeholder="">
+          </div>
+
+          <button type="submit" [disabled]="loginForm.invalid || isLoading()" 
+                  class="btn btn-clean w-100 py-2 rounded-3">
+            @if (isLoading()) {
+              <span class="spinner-border spinner-border-sm me-2"></span>
+              Signing in...
+            } @else {
+              Sign In
+            }
+          </button>
+        </form>
+
+        <div class="text-center mt-4">
+          <p class="text-muted small">
+            Need an account? 
+            <a routerLink="/register" class="text-primary-custom fw-bold text-decoration-none">Register</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

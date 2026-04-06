@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="code.cs" />
+  </Folder>
+  <Project Path="AuthService.csproj" />
+</Solution>
