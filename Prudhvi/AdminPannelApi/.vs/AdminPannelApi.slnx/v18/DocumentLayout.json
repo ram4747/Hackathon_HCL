@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\models\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\models\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|c:\\users\\chennakesi prudhvi\\onedrive\\desktop\\prudhvi\\adminpannelapi\\adminpannelapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{582900A1-C953-B5D2-8C22-868C3D178A09}|AdminPannelApi\\AdminPannelApi.csproj|solutionrelative:adminpannelapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AdminPannelApi\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:56:15.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Program.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Program.cs",
+              "RelativeToolTip": "AdminPannelApi\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAArwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:54:42.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Models\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\MenuItem.cs",
+              "RelativeToolTip": "AdminPannelApi\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:00:30.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\Order.cs",
+              "RelativeToolTip": "AdminPannelApi\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:00:55.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\OrderItem.cs",
+              "RelativeToolTip": "AdminPannelApi\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:01:08.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Services\\AdminService.cs",
+              "RelativeToolTip": "AdminPannelApi\\Services\\AdminService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:03:08.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Services\\IAdminService.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Services\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Services\\IAdminService.cs",
+              "RelativeToolTip": "AdminPannelApi\\Services\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:02:49.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Promotion.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\Promotion.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Models\\Promotion.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Models\\Promotion.cs",
+              "RelativeToolTip": "AdminPannelApi\\Models\\Promotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:01:25.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AdminPannelApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AdminPannelApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA8wCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:56:38.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\appsettings.json",
+              "RelativeDocumentMoniker": "AdminPannelApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Chennakesi Prudhvi\\OneDrive\\Desktop\\Prudhvi\\AdminPannelApi\\AdminPannelApi\\appsettings.json",
+              "RelativeToolTip": "AdminPannelApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T05:54:14.835Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
