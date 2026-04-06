@@ -1,0 +1,41 @@
+<div class="container mt-5">
+
+  <!-- Hero -->
+  <div class="text-center py-5 rounded-4 mb-5"
+    style="background: linear-gradient(135deg, #ff6b35, #f7c59f);">
+    <h1 class="text-white fw-bold">🍽️ Food Express</h1>
+    <p class="text-white fs-5">Fresh food, delivered fast 🚀</p>
+    <button class="btn btn-light btn-lg mt-2 fw-bold" (click)="goMenu()">
+      Order Now →
+    </button>
+  </div>
+
+  <!-- Feature Cards -->
+  <div class="row text-center g-4">
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <div style="font-size: 3rem;">🍕</div>
+        <h5 class="mt-3">Browse Menu</h5>
+        <p class="text-muted">Pizza, Burgers, Drinks & more</p>
+        <button class="btn btn-primary mt-auto" (click)="goMenu()">View Menu</button>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <div style="font-size: 3rem;">🛒</div>
+        <h5 class="mt-3">Your Cart</h5>
+        <p class="text-muted">Review items & total price</p>
+        <button class="btn btn-success mt-auto" (click)="goCart()">View Cart</button>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <div style="font-size: 3rem;">⚡</div>
+        <h5 class="mt-3">Fast Delivery</h5>
+        <p class="text-muted">Orders delivered in 30 mins</p>
+        <button class="btn btn-warning mt-auto" (click)="goMenu()">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+</div>

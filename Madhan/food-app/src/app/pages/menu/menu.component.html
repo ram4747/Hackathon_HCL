@@ -1,0 +1,88 @@
+<div class="container mt-4">
+
+  <!-- Header -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>🍕 Our Menu</h2>
+    <button class="btn btn-outline-success" (click)="goCart()">
+      🛒 Cart <span class="badge bg-success">{{cartCount}}</span>
+    </button>
+  </div>
+
+  <!-- Category Filter -->
+  <div class="mb-4">
+    <button class="btn btn-sm me-2"
+      [ngClass]="selectedCategory === '' ? 'btn-dark' : 'btn-outline-dark'"
+      (click)="filterCategory('')">All</button>
+    <button class="btn btn-sm me-2"
+      [ngClass]="selectedCategory === 'Pizza' ? 'btn-danger' : 'btn-outline-danger'"
+      (click)="filterCategory('Pizza')">🍕 Pizza</button>
+    <button class="btn btn-sm me-2"
+      [ngClass]="selectedCategory === 'Drinks' ? 'btn-primary' : 'btn-outline-primary'"
+      (click)="filterCategory('Drinks')">🥤 Drinks</button>
+    <button class="btn btn-sm me-2"
+      [ngClass]="selectedCategory === 'Dessert' ? 'btn-warning' : 'btn-outline-warning'"
+      (click)="filterCategory('Dessert')">🍰 Dessert</button>
+    <button class="btn btn-sm me-2"
+      [ngClass]="selectedCategory === 'Burger' ? 'btn-success' : 'btn-outline-success'"
+      (click)="filterCategory('Burger')">🍔 Burger</button>
+  </div>
+
+  <!-- Menu Cards — Click to open detail -->
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let item of filteredMenu">
+      <div class="card h-100 shadow-sm border-0 item-card"
+        style="cursor:pointer;" (click)="openItem(item)">
+        <div class="text-center py-4 bg-light rounded-top" style="font-size: 4rem;">
+          {{ getEmoji(item.category) }}
+        </div>
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <h5 class="card-title mb-1">{{ item.name }}</h5>
+            <span class="badge bg-secondary">{{ item.category }}</span>
+          </div>
+          <p class="text-success fw-bold fs-5 mt-2">₹{{ item.price }}</p>
+          <p class="text-muted small">Click to view & add to cart</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Item Detail Modal -->
+  <div class="modal-overlay" *ngIf="selectedItem" (click)="closeItem()">
+    <div class="modal-box" (click)="$event.stopPropagation()">
+
+      <div class="text-center mb-3" style="font-size: 5rem;">
+        {{ getEmoji(selectedItem.category) }}
+      </div>
+
+      <h3 class="text-center">{{ selectedItem.name }}</h3>
+      <p class="text-center text-muted">{{ selectedItem.category }}</p>
+      <h4 class="text-center text-success fw-bold">₹{{ selectedItem.price }}</h4>
+
+      <hr>
+
+      <!-- Quantity -->
+      <div class="d-flex justify-content-center align-items-center gap-3 my-3">
+        <button class="btn btn-outline-secondary" (click)="decreaseQty()">−</button>
+        <span class="fs-5 fw-bold">{{ quantity }}</span>
+        <button class="btn btn-outline-secondary" (click)="increaseQty()">+</button>
+      </div>
+
+      <p class="text-center text-muted">
+        Subtotal: <strong class="text-success">₹{{ selectedItem.price * quantity }}</strong>
+      </p>
+
+      <!-- Buttons -->
+      <div class="d-flex gap-2 mt-3">
+        <button class="btn btn-secondary w-50" (click)="closeItem()">
+          ✕ Cancel
+        </button>
+        <button class="btn btn-primary w-50" (click)="addToCart()">
+          🛒 Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
