@@ -1,0 +1,23 @@
+﻿Using launch settings from C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Properties\launchSettings.json...
+Building...
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\MenuItem.cs(12,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\Promotion.cs(8,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(94,17): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(95,17): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(96,17): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+dotnet : 
+At line:1 char:1
++ dotnet run 2>&1 | 
+Out-File -FilePath 
+"runtime_errors.txt" 
+-Encoding u ...
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (:St  
+  ring) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+The build failed. Fix the 
+build errors and run again.

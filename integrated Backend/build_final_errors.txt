@@ -1,0 +1,9 @@
+﻿  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Backend_HCL -> C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\bin\Debug\net8.0\Backend_HCL.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.22

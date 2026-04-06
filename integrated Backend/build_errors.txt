@@ -1,0 +1,19 @@
+﻿  Determining projects to restore...
+  All projects are up-to-date for restore.
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\MenuItem.cs(12,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\Promotion.cs(8,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(95,132): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(96,135): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(97,131): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+
+Build FAILED.
+
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\MenuItem.cs(12,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Model\Promotion.cs(8,22): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(95,132): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(96,135): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Program.cs(97,131): error CS0117: 'MenuItem' does not contain a definition for 'ImageUrl' [C:\Users\pawan\OneDrive\Attachments\Desktop\Hackathon_HCL\Unified_Hackathon_API\Backend_HCL.csproj]
+    2 Warning(s)
+    3 Error(s)
+
+Time Elapsed 00:00:02.59

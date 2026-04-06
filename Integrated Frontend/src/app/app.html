@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" routerLink="/">🚀 Unified Hackathon App</a>
+    
+    <div class="ms-auto d-flex align-items-center">
+      <ng-container *ngIf="authService.isAuthenticated(); else guestLinks">
+        <a routerLink="/menu" class="nav-link text-white me-3" routerLinkActive="fw-bold">🍴 Menu</a>
+        <a routerLink="/cart" class="nav-link text-white me-3" routerLinkActive="fw-bold">🛒 Cart</a>
+        <a routerLink="/my-orders" class="nav-link text-white me-3" routerLinkActive="fw-bold">📦 My Orders</a>
+        
+        <span class="badge bg-primary me-3">{{ authService.userRole() }}</span>
+        
+        <button (click)="logout()" class="btn btn-outline-danger btn-sm">Logout</button>
+      </ng-container>
+
+      <ng-template #guestLinks>
+        <a routerLink="/login" class="btn btn-outline-light btn-sm me-2">Login</a>
+        <a routerLink="/register" class="btn btn-primary btn-sm">Register</a>
+      </ng-template>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <router-outlet />
+</div>

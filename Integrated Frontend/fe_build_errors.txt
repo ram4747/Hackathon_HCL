@@ -1,0 +1,50 @@
+﻿[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [5.595 seconds] - 2026-04-06T10:27:41.601Z
+
+node.exe : [1m[31m[31mX 
+[41;31m[[41;97mERROR[41;
+31m][0m [1mTS2551: 
+Property 'getOrders' does 
+not exist on type 
+'OrderService'. Did you 
+mean 'getMyOrders'?[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\
+Users\pawan\AppData\Roaming
+\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: ([1  
+  m[31m[31mX...r-compi   
+ ler][0m:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+    src/app/pages/my-orders
+/my-orders.ts:23:22:
+[37m      23 Γöé     this.
+orderService.[32mgetOrders
+[37m().subscribe({
+         Γò╡               
+        [32m~~~~~~~~~[0m
+
+  'getMyOrders' is 
+declared here.
+
+    src/app/services/order.
+service.ts:14:2:
+[37m      14 Γöé   
+[32mgetMyOrders[37m(): 
+Observable<Order[]> {
+         Γò╡   
+[32m~~~~~~~~~~~[0m
+
+[39m[22m

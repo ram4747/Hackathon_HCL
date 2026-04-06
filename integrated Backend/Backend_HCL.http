@@ -1,0 +1,6 @@
+@Backend_HCL_HostAddress = http://localhost:5171
+
+GET {{Backend_HCL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
