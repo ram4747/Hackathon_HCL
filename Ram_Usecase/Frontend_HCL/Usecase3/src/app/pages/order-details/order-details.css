@@ -1,0 +1,43 @@
+.card {
+  border-radius: 12px;
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.step-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.step-inactive       { background: #e9ecef; color: #adb5bd; }
+.step-active-warning { background: #ffc107; color: #000; }
+.step-active-primary { background: #0d6efd; color: #fff; }
+.step-active-success { background: #198754; color: #fff; }
+
+.step-line {
+  height: 3px;
+  background: #dee2e6;
+  margin-bottom: 18px;
+}
+
+.step-line-active { background: #0d6efd; }
+.step-line-done   { background: #198754; }
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+
+.live-dot {
+  color: red;
+  animation: blink 1.2s infinite;
+  display: inline-block;
+}
